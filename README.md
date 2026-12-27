@@ -1,6 +1,6 @@
 # MiniPLE — Experiments 1–6 source archive
 
-This archive contains the final source overlays for six MiniPLE experiments.
+This archive contains the final source overlays for seven MiniPLE experiments.
 Each experiment has its own directory to avoid collisions between files named
 `model.py`, `train.py`, and `sampled_softmax.py`.
 
@@ -14,13 +14,14 @@ Each experiment has its own directory to avoid collisions between files named
 | 4 | `04_original_wide_shallow_160m` | 18x640, FFN 3648 | 159,767,056 | Original wide-shallow geometry, same repository-baseline recipe |
 | 5 | `05_depth_scaled_deep_narrow_160m` | 24x576, FFN 2432 | 160,381,272 | Experiment 3 plus fixed residual scale 1/sqrt(layer_index+1) |
 | 6 | `06_deep_narrow_original_budget_146m` | 24x576, FFN 1920 | 146,225,496 | Experiment 3 recipe at original deep-narrow parameter budget |
-
+| 7 | `miniple_experiment7_cosine_zero_160m_14336_first_stage` | 24x576, FFN 2432 | 160,381,272 | Experiment 3 recipe with the custom sampled-softmax/cosine trainer|
 ## Key controlled comparisons
 
 - **Experiment 3 vs 4:** deep/narrow versus wide/shallow at approximately matched 160M parameters, with the same repository-baseline training recipe.
 - **Experiment 3 vs 5:** effect of the fixed progressive depth-dependent residual scaling rule.
 - **Experiment 3 vs 6:** effect of FFN width/parameter budget within the same deep-narrow architecture and same repository-baseline training recipe.
 - **Experiment 1 vs 6:** same original-budget deep-narrow design, but different training recipes; use this to study schedule/softmax changes rather than architecture.
+- **Experiment 3 vs 7:** same original-budget deep-narrow design, but different training recipes; use this to study schedule differences between WSD and Cosine Decay to zero.
 
 ## Shared project dependencies
 
