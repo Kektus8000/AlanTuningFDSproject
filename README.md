@@ -1,4 +1,4 @@
-# MiniPLE — Experiments 1–6 source archive
+# MiniPLE — Experiments 1–7 source archive
 
 This archive contains the final source overlays for seven MiniPLE experiments.
 Each experiment has its own directory to avoid collisions between files named
